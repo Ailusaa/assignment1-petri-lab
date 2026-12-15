@@ -60,3 +60,13 @@ At first, I had a problem with the Main class configuration in IntelliJ. The pro
 ## 5. AI use
 
 I used ChatGPT to understand the assignment, learn Java concepts, write and understand parts of the code, find errors and prepare the class diagram and README. I checked the program by running Main and PetriTests in IntelliJ IDEA.
+
+
+## Project structure
+
+- `Microbe.java` — represents one microbe.
+- `PetriDish.java` — stores and manages microbes.
+- `Main.java` — runs the simulation.
+- `PetriTests.java` — checks the program.
+- `docs/` — contains the UML diagram and screenshots.
+- 
