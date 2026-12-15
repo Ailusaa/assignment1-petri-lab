@@ -41,7 +41,7 @@ Add a screenshot of the Main program output here.
 
 ### Test results
 
-![Test results](docs/screenshots/test-results.png)
+![Test results](docs/screenshots/testResults.png)
 
 ## 4. Questions
 
