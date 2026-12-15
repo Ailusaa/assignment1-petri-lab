@@ -69,4 +69,10 @@ I used ChatGPT to understand the assignment, learn Java concepts, write and unde
 - `Main.java` — runs the simulation.
 - `PetriTests.java` — checks the program.
 - `docs/` — contains the UML diagram and screenshots.
-- 
+
+## Technologies
+
+- Java 17
+- IntelliJ IDEA
+- Object-Oriented Programming (OOP)
+- GitHub
